@@ -26,6 +26,7 @@ The ARINC653 execution environment (APEX) is under development.
 4. [Building](building/index.md)
     1. [Linux](building/linux.md)
     2. [Windows](building/windows.md)
+    3. [Software Bill of Materials](building/sbom.md)
 5. [Running system on targets](quickstart/index.md)
     1. [Running system on `armv7m4-stm32l4x6-nucleo` (ST STM32L4x)](quickstart/armv7m4-stm32l4x6-nucleo.md)
     2. [Running system on `armv7m7-imxrt105x-evk` (NXP i.MX RT105x)](quickstart/armv7m7-imxrt105x-evk.md)
