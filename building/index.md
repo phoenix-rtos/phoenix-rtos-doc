@@ -15,6 +15,7 @@ but to a limited extent.
 
 linux.md
 windows.md
+sbom.md
 ```
 
 ## Building script
@@ -83,7 +84,10 @@ The available components are listed below:
 
 - `image` - system image to be loaded to the target,
 
-- `host` - host system utils.
+- `host` - host system utils,
+
+- `sbom` - [Software Bill of Materials](sbom.md) of the image (not included in
+  `all`).
 
 For example, in ia32-generic-qemu target `all` means `core fs image project ports host`.</br>
 For the other targets, `all` can be different components configurations. </br>
