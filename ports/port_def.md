@@ -102,6 +102,11 @@ then `src_path="somepkg-1.27-src"`.
 `license_file`
 : Path to the license file within the source tree.
 
+`cpe23` (optional)
+: The [CPE 2.3](https://nvd.nist.gov/products/cpe) identifier of the ported software (e.g.,
+  `cpe:2.3:a:busybox:busybox:${version}:*:*:*:*:*:*:*`), used to identify it in the
+  [SBOM](../building/sbom.md) for vulnerability tracking.
+
 ### Requirements
 
 `supports`
